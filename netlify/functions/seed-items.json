@@ -1,0 +1,137 @@
+[
+ {
+  "id": "c1",
+  "cat": "kolhapuri",
+  "name": "Kolhapuri Solid Saaj",
+  "desc": "An iconic Kolhapuri Saaj with dual gold bead strands, an ornate central pendant with a ruby-red stone, and traditional gold bead droplets.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/771f44a5e_KolhapuriSolidSaaj.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c2",
+  "cat": "necklaces",
+  "name": "Galsar",
+  "desc": "A traditional mangalsutra-style Galsar with black and gold bead strands, adorned with crescent and star gold pendants set with red gemstones.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/1d7a0895e_Galsar.jpg",
+  "msg": "",
+  "featured": false
+ },
+ {
+  "id": "c3",
+  "cat": "tik",
+  "name": "W Peti Tik",
+  "desc": "A wide choker-style gold tik with intricate chevron-pattern metalwork, rows of gold beads, and a central ruby stone with braided cord closure.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/dd82d4824_WPetiTik.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c4",
+  "cat": "ear",
+  "name": "Bugadi",
+  "desc": "Traditional Maharashtrian Bugadi ear ornaments with fine beaded chains, bell-shaped jhumka designs, and intricate gold granular work.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/d814398bb_Bugadi.jpg",
+  "msg": "",
+  "featured": false
+ },
+ {
+  "id": "c5",
+  "cat": "light",
+  "name": "Ethnic Light Weight Necklace",
+  "desc": "An elegant lightweight gold choker with a circular floral pendant, ruby stone centrepiece, open-lattice side bands, and colourful bead droplets.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/36c9e4f3b_EthnicLightWeightNecklace.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c6",
+  "cat": "kolhapuri",
+  "name": "Kolhapuri Wax Saaj",
+  "desc": "A traditional Kolhapuri Wax Saaj with ornate oval gold plates linked by fine wire, granulated beadwork, and deep red stone accents.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/0316efaf0_KolhapuriWaxSaaj.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c7",
+  "cat": "necklaces",
+  "name": "Kolhapuri Lambat Mala",
+  "desc": "A striking Lambat Mala with gold deity pendants on maroon straps, flowing into triple strands of elongated diamond-shaped gold beads.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/45138eb64_KolhapuriLambatMala.jpg",
+  "msg": "",
+  "featured": false
+ },
+ {
+  "id": "c8",
+  "cat": "kolhapuri",
+  "name": "Kolhapuri Tushi",
+  "desc": "A timeless Kolhapuri Tushi choker with dense gold beadwork in a lattice arrangement, featuring a teardrop ruby centrepiece and braided cord.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/7bf556e9b_KolhapuriTushi.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c9",
+  "cat": "tik",
+  "name": "Belpan Tik",
+  "desc": "An elegant Belpan Tik with a teardrop ruby pendant accented by a green stone, intricate floral filigree, and a dense gold bead chain.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/e1dcabb43_BelpanTik.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c10",
+  "cat": "necklaces",
+  "name": "Ethnic Kolhapuri Pendants",
+  "desc": "A set of traditional Kolhapuri gold pendants with circular ruby-set centres, granulated bead borders, and decorative finial posts.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/2154c5a91_EthnicKolhapuriPendants.jpg",
+  "msg": "",
+  "featured": false
+ },
+ {
+  "id": "c11",
+  "cat": "bangles",
+  "name": "Ethnic Ladies Kada",
+  "desc": "An ornate hinged gold kada with a decorative central clasp, amber stone accents, heart-shaped filigree panels, and granulated gold beadwork.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/318e31c8c_EthnicLadiesKada.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c12",
+  "cat": "necklaces",
+  "name": "Galsar Pieces",
+  "desc": "A collection of gold Galsar components including crescent pendants with ruby stones, floral medallions, and beaded filigree pieces.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/e6e5b48c1_GalsarPieces.jpg",
+  "msg": "",
+  "featured": false
+ },
+ {
+  "id": "c13",
+  "cat": "light",
+  "name": "Ethnic Necklace",
+  "desc": "Two elegant gold necklace sets — one with a pear-shaped embossed pendant and the other with a diamond pendant featuring red stone inlays.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/e1d7a483a_EthnicNecklace.jpg",
+  "msg": "",
+  "featured": false
+ },
+ {
+  "id": "c14",
+  "cat": "necklaces",
+  "name": "Galsar Mala",
+  "desc": "A mangalsutra-style Galsar Mala with black bead strands, gold spacer beads, leaf-shaped gold pendants, and a central ornate pendant with red stone.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/cfd469067_GalsarMala.jpg",
+  "msg": "",
+  "featured": true
+ },
+ {
+  "id": "c15",
+  "cat": "light",
+  "name": "Light Weight Mala",
+  "desc": "A delicate three-strand mala with translucent dark red beads alternating with textured gold spindle-shaped beads, creating a graceful layered drape.",
+  "image": "https://media.base44.com/images/public/6a3a3273895603b322a123c9/0c2cc56c3_LightWeightMala.jpg",
+  "msg": "",
+  "featured": false
+ }
+]

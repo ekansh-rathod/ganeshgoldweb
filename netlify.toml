@@ -1,0 +1,23 @@
+# Static site in public/, API and image serving as Netlify Functions.
+# Route paths are declared in each function via `export const config`,
+# so no redirect rules are needed here.
+
+[build]
+  publish   = "public"
+  command   = "echo 'no build step'"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["netlify/functions/seed-items.json"]
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
